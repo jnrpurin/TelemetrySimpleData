@@ -1,0 +1,6 @@
+@WebApplication_TelemetryPDApi_HostAddress = http://localhost:5056
+
+GET {{WebApplication_TelemetryPDApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
